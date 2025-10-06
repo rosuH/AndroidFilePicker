@@ -18,12 +18,12 @@ class PicassoEngine : ImageEngine {
         placeholder: Int
     ) {
         if (url?.startsWith("http") == true) {
-            Picasso.with(context)
+            Picasso.get()
                 .load(url)
                 .placeholder(placeholder)
                 .into(imageView)
         } else {
-            Picasso.with(context)
+            Picasso.get()
                 .load(File(url))
                 .placeholder(placeholder)
                 .into(imageView)

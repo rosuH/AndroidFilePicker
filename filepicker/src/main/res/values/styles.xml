@@ -1,4 +1,4 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <style name="FilePickerTheme" parent="Theme.AppCompat.Light.NoActionBar">
         <item
             name="android:windowOptOutEdgeToEdgeEnforcement"
