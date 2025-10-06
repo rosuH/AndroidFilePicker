@@ -7,12 +7,12 @@ apply plugin: 'maven-publish'
 group='com.github.rosuH'
 
 android {
+    namespace 'me.rosuh.filepicker'
     defaultConfig {
-        minSdkVersion 16
-        compileSdk 33
-        targetSdkVersion 33
+        minSdkVersion 21
+        compileSdk 35
 
-        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
     }
 
@@ -28,8 +28,8 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 }
 
@@ -49,18 +49,17 @@ afterEvaluate {
 
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
-    compileOnly 'com.squareup.picasso:picasso:2.5.2'
-    compileOnly ("com.github.bumptech.glide:glide:4.9.0") {
+    compileOnly 'com.squareup.picasso:picasso:2.71828'
+    compileOnly ('com.github.bumptech.glide:glide:5.0.5') {
         exclude group: "com.android.support"
     }
-    def kotlin_version = '1.6.0'
+    def kotlin_version = '1.8.22'
     implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
 
-    implementation 'androidx.appcompat:appcompat:1.3.0'
-    implementation 'androidx.recyclerview:recyclerview:1.2.1'
-    implementation 'androidx.constraintlayout:constraintlayout:2.1.2'
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.recyclerview:recyclerview:1.4.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
     implementation "androidx.swiperefreshlayout:swiperefreshlayout:1.1.0"
-    testImplementation 'junit:junit:4.12'
-    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
-    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+    testImplementation 'junit:junit:4.13.2'
+    // Removed androidTest dependencies to avoid minSdk conflicts in library module
 }

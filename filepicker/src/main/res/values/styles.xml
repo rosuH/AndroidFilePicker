@@ -1,6 +1,11 @@
-<resources>
-
-    <style name="FilePickerThemeRail" parent="Theme.AppCompat.Light.NoActionBar">
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="FilePickerTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item
+            name="android:windowOptOutEdgeToEdgeEnforcement"
+            tools:targetApi="35">true
+        </item>
+    </style>
+    <style name="FilePickerThemeRail" parent="FilePickerTheme">
         <item name="colorPrimary">@color/rail_color_primary</item>
         <item name="colorPrimaryDark">@color/rail_color_primary_dark</item>
         <item name="colorAccent">@color/rail_color_accent</item>
@@ -15,7 +20,7 @@
 
 
     <!--https://material.io/design/material-studies/reply.html#-->
-    <style name="FilePickerThemeReply" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="FilePickerThemeReply" parent="FilePickerTheme">
         <item name="colorPrimary">@color/reply_color_primary</item>
         <item name="colorPrimaryDark">@color/reply_color_primary_dark</item>
         <item name="colorAccent">@color/reply_color_accent</item>
@@ -29,7 +34,7 @@
     </style>
 
     <!--https://material.io/design/material-studies/crane.html#about-crane-->
-    <style name="FilePickerThemeCrane" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="FilePickerThemeCrane" parent="FilePickerTheme">
         <item name="colorPrimary">@color/crane_color_primary</item>
         <item name="colorPrimaryDark">@color/crane_color_primary_dark</item>
         <item name="colorAccent">@color/crane_color_accent</item>
@@ -42,7 +47,7 @@
         <item name="background">@drawable/btn_selector_file_picker_crane</item>
     </style>
     <!--https://material.io/design/material-studies/shrine.html#about-shrine-->
-    <style name="FilePickerThemeShrine" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="FilePickerThemeShrine" parent="FilePickerTheme">
         <item name="colorPrimary">@color/shrine_color_primary</item>
         <item name="colorPrimaryDark">@color/shrine_color_primary_dark</item>
         <item name="colorAccent">@color/shrine_color_accent</item>
