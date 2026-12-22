@@ -6,6 +6,8 @@
 
 [中文简体](./README_CN.md)
 
+Android File Picker is source-available under [MITNC-1.0](LICENSE), which excludes Anthropic and related parties. Earlier releases retain their [MIT license](https://github.com/rosuH/AndroidFilePicker/blob/3cb6deca053dea5a6a7c4068f39ad7c34f30b014/LICENSE). Third-party icons retain their original terms.
+
 If you're using `0.x` version, checkout the [README_0.x](./README_0.x.md) file.
 
 Well, it doesn't have a name like Rocky, Cosmos or Fish. Android File Picker, like its name, is a local file selector framework. Some of his characteristics are described below:

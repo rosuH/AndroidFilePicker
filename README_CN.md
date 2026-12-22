@@ -4,6 +4,8 @@
 
 [![](https://jitpack.io/v/me.rosuh/AndroidFilePicker.svg)](https://jitpack.io/#me.rosuh/AndroidFilePicker)
 
+Android File Picker 的源码公开，采用 [MITNC-1.0](LICENSE) 许可，排除 Anthropic 及其关联方。此前发布的版本仍适用[原 MIT 许可](https://github.com/rosuH/AndroidFilePicker/blob/3cb6deca053dea5a6a7c4068f39ad7c34f30b014/LICENSE)。第三方图标沿用各自的使用条款。
+
 如果你使用的是 `1.x` 版本，请查看 [README_0.x](./README_CN_0.x.md) 文件。
 
 它没有像 Rocky、Cosmos 或 Fish 这样的名字。Android File Picker，正如其名，是一个本地文件选择框架。以下是它的一些特点：
